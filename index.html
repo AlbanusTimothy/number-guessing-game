@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="game.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Number Guessing Game</h1>
+        <p>Guess a number between <span id="min-num">1</span> and <span id="max-num">100</span></p>
+        
+        <input type="number" id="guess-input" placeholder="Enter your guess">
+        <button id="guess-btn">Guess</button>
+        
+        <p id="message"></p>
+        <p id="history"></p>
+
+        <button id="music-btn">🔊</button>
+        
+        <!-- Audio elements -->
+        <audio id="bg-music" src="game sounds/30 Minutes Relaxing Felt Piano _ Original Music by Jacob's Piano.mp3" loop autoplay></audio>
+        <audio id="correct-sound" src="game sounds/YEHEY CLAP SOUND EFFECT Awarding.mp3"></audio>
+        <audio id="wrong-sound" src="game sounds/Wrong Buzzer - Sound Effect.mp3"></audio>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
